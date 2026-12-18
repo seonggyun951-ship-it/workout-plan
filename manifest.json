@@ -1,0 +1,22 @@
+{
+  "short_name": "운동 기록",
+  "name": "운동 기록",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "theme_color": "#14161B",
+  "background_color": "#14161B"
+}
